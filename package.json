@@ -1,0 +1,22 @@
+{
+  "name": "job-tracker-jd-match",
+  "version": "1.0.0",
+  "description": "Job Tracker + JD Match Analyzer \u2014 track applications and measure how well your skills match a job description.",
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  },
+  "license": "MIT",
+  "author": "Aryan Upadhyay"
+}
